@@ -1,51 +1,61 @@
-# Hi, I'm Ankith Janumpally
+# Hi, I'm Ankith Janumpally 👋
 
-**Biomedical Engineering · Medical Imaging · Machine Learning**
+**Biomedical Engineer | Medical Imaging Algorithms | C++ / Python | Machine Learning & Computer Vision**
 
-I'm a biomedical engineering student at **Case Western Reserve University**, pursuing a BS in Biomedical Engineering (May 2027) and an MS (expected December 2027), with a minor in Computer Science. My interests center on medical image reconstruction, segmentation, and imaging software for image-guided interventions and surgical robotics.
+I'm a biomedical engineering graduate student at **Case Western Reserve University**, working at the intersection of **medical image reconstruction, image analysis, and software for clinical imaging systems**. I earned my **B.S. in Biomedical Engineering (Computing Track)** with a **minor in Computer Science** in December 2026 and am pursuing an **M.S. in Biomedical Engineering (Biomedical Imaging)**, expected December 2027.
 
-During my **Summer 2026 MR Engineering internship at GE HealthCare**, I worked on C++ image reconstruction software, focusing on speed and accuracy.
+I enjoy turning imaging research into reliable, practical algorithms—from MRI reconstruction and quantitative cardiac analysis to segmentation and medical computer vision. I'm particularly interested in **image-guided interventions and surgical robotics**.
+
+[**LinkedIn**](https://www.linkedin.com/in/ankith-janumpally/) · [**Email**](mailto:Ankithjr@gmail.com) · [**GitHub Projects**](https://github.com/ankithjr?tab=repositories)
+
+## Experience
+
+**GE HealthCare — MR Reconstruction Software Engineering Intern** · May–Aug 2026  
+- Worked on production **C++ MRI reconstruction** software, improving processing flow by moving phase-shifting operations upstream.
+- Investigated and resolved **phase-chop artifacts** through reconstruction-pipeline debugging and analysis.
+- Validated changes with MRI engineers for compatibility with a clinical imaging software pipeline.
+
+**Cleveland Clinic — Cardiovascular Innovation Research Center** · Aug 2024–present  
+- Developed a **cardiac MRI wall-thickness quantification** algorithm using distances between segmented myocardial boundaries.
+- Co-developed rule-based **hypertrophic cardiomyopathy (HCM) diagnostic-support** logic using wall thickness and left ventricular mass index.
+- Benchmarked imaging-analysis pipelines for execution time and computational efficiency.
 
 ## Featured Projects
 
-### [Polyp Segmentation with nnU-Net, nnWNet & Prediction-Level Fusion](https://github.com/ankithjr/nnwnet-polyp-segmentation)
+### [Polyp Segmentation — nnU-Net, nnWNet & Prediction Fusion](https://github.com/ankithjr/nnwnet-polyp-segmentation)
+**Python · PyTorch · nnU-Net · nnWNet · Segmentation Evaluation**
 
-A five-fold evaluation of complementary segmentation architectures and prediction-level fusion on **1,000 Kvasir-SEG colonoscopy images**.
+- Evaluated **1,000 Kvasir-SEG endoscopic images** using matched **five-fold cross-validation**.
+- Implemented **equal-weight, scalar-weighted, and confidence-gated** prediction-level fusion.
+- Achieved **0.9015 mean Dice** and **10.9% lower mean HD95** compared with standalone nnWNet using equal-weight fusion.
+- Analyzed paired statistical significance, polyp-size subgroups, and cases where ensemble predictions improved or degraded segmentation.
 
-- Evaluated **nnU-Net and nnWNet** on matched five-fold splits, with 800 training and 200 validation images per fold.
-- Implemented and compared **equal-weight, scalar-weighted, and pixelwise confidence-gated fusion** of model probability maps.
-- Achieved **0.9015 mean Dice** and **46.59 px mean HD95** with equal-weight fusion, improving Dice by **0.0069** and reducing mean HD95 by approximately **10.9%** versus nnWNet.
-- Used paired statistical tests with **Holm correction**, polyp-size analysis, and qualitative failure cases to investigate when fusion helps or degrades segmentation.
+### [Brain Glioma MRI Segmentation & WHO Grade Prediction](https://github.com/ankithjr/brain-mri-tumor-segmentation-and-grade-prediction)
+**Python · PyTorch · 3D nnU-Net · 3D CNN**
 
-### [Hepatic Vessel & Tumor Segmentation](https://github.com/ankithjr/hepatic-vessel-tumor-segmentation)
+- Built a two-stage pipeline integrating **3D MRI tumor segmentation** with **CNN-based WHO grade prediction**.
+- Evaluated on patient-disjoint data, achieving **0.8438 mean foreground Dice** and **80.0% held-out grading accuracy**.
+- Assessed segmentation and classification performance separately to characterize model reliability.
 
-A 3D CT segmentation pipeline using **nnU-Net v2** and a custom vessel-specific **clDice loss**.
+### [3D Hepatic Vessel & Tumor Segmentation](https://github.com/ankithjr/hepatic-vessel-tumor-segmentation)
+**Python · PyTorch · nnU-Net · clDice · CT**
 
-- Used **303 CT volumes**, with **61 cases** reserved for independent holdout evaluation.
-- Compared the baseline and topology-aware model under the same architecture, data split, and training settings.
-- Improved mean foreground Dice from **0.6514 to 0.6536**, with per-case error analysis and qualitative comparisons.
-- Trained on an RTX 2080 Ti using **SLURM/HPC**.
-
-### [Brain MRI Tumor Segmentation & Grade Prediction](https://github.com/ankithjr/brain-mri-tumor-segmentation-and-grade-prediction)
-
-**In development:** a multisequence MRI project using **UCSF-PDGM** to segment diffuse gliomas and predict CNS WHO grade.
-
-- Currently working on data acquisition and validation; the PyTorch/GPU environment is verified.
-- Planning patient-disjoint evaluation, class-imbalance handling, and reproducible segmentation and classification experiments.
-- Model training and evaluation results are forthcoming.
+- Developed and evaluated a **3D nnU-Net** with a vessel-specific topology-aware **clDice loss**.
+- Used **303 annotated CT volumes**, reserving **61 cases** for independent holdout evaluation.
+- Improved mean foreground Dice from **0.6514 to 0.6536** while studying anatomical vessel connectivity.
 
 ## Technical Skills
 
-| Area | Tools & Experience |
-| :--- | :--- |
-| Programming | Python, C++, MATLAB |
-| Deep Learning | PyTorch, nnU-Net, 3D medical image segmentation |
-| Medical Imaging | MRI reconstruction, CT/MRI processing, segmentation, registration, DICOM, 3D Slicer |
-| Scientific Computing | NumPy, SciPy, pandas, scikit-learn, NiBabel, Matplotlib |
-| Development & Compute | Git/GitHub, Linux, SLURM, CUDA-enabled GPU workflows |
+| Focus | Tools and methods |
+| --- | --- |
+| **Programming & Software** | C++, Python, MATLAB, Java, R, Git, Linux, Qt, GUI development |
+| **Medical Imaging** | MRI reconstruction, CT/MRI image processing, segmentation, registration, DICOM, NIfTI |
+| **Machine Learning & Vision** | PyTorch, OpenCV, nnU-Net, CNNs, vision transformers, prediction fusion, model evaluation |
+| **3D Imaging & Visualization** | VTK, 3D Slicer, ITK-SNAP, volumetric visualization |
+| **Research & Compute** | NumPy, scientific computing, GPU/HPC workflows, quantitative validation |
 
-## What I'm Working Toward
+## Interests
 
-I'm interested in building reliable imaging algorithms and software that support diagnosis and intervention—from MRI reconstruction and medical computer vision to surgical perception and navigation.
+**Medical imaging algorithms · MRI reconstruction · Computer vision for surgery · Image-guided interventions · Surgical robotics**
 
-**Seeking US-based Summer 2027 internships** in medical imaging algorithms, medical AI, and surgical robotics imaging.
+I'm interested in **Summer 2027 internship opportunities** in medical imaging R&D, clinical imaging software, surgical computer vision, and robotics perception.
