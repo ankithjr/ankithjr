@@ -8,6 +8,15 @@ During my **Summer 2026 MR Engineering internship at GE HealthCare**, I worked o
 
 ## Featured Projects
 
+### [Polyp Segmentation with nnU-Net, nnWNet & Prediction-Level Fusion](https://github.com/ankithjr/nnwnet-polyp-segmentation)
+
+A five-fold evaluation of complementary segmentation architectures and prediction-level fusion on **1,000 Kvasir-SEG colonoscopy images**.
+
+- Evaluated **nnU-Net and nnWNet** on matched five-fold splits, with 800 training and 200 validation images per fold.
+- Implemented and compared **equal-weight, scalar-weighted, and pixelwise confidence-gated fusion** of model probability maps.
+- Achieved **0.9015 mean Dice** and **46.59 px mean HD95** with equal-weight fusion, improving Dice by **0.0069** and reducing mean HD95 by approximately **10.9%** versus nnWNet.
+- Used paired statistical tests with **Holm correction**, polyp-size analysis, and qualitative failure cases to investigate when fusion helps or degrades segmentation.
+
 ### [Hepatic Vessel & Tumor Segmentation](https://github.com/ankithjr/hepatic-vessel-tumor-segmentation)
 
 A 3D CT segmentation pipeline using **nnU-Net v2** and a custom vessel-specific **clDice loss**.
