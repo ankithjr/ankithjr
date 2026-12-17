@@ -1,4 +1,4 @@
-# Hi, I'm Ankith Janumpally 👋
+# Hi, I'm Ankith Janumpally 
 
 **Biomedical Engineer | Medical Imaging Algorithms | C++ / Python | Machine Learning & Computer Vision**
 
